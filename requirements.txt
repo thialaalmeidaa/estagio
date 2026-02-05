@@ -1,0 +1,20 @@
+# Dependências do projeto - Integração com API ANS
+# Instalar com: pip install -r requirements.txt
+
+# Manipulação de dados
+pandas>=1.5.0
+
+# Requisições HTTP
+requests>=2.28.0
+
+# Parsing de HTML
+beautifulsoup4>=4.11.0
+
+# Validação de documentos brasileiros (CNPJ)
+validate-docbr>=1.0.5
+
+# Conexão com MySQL
+mysql-connector-python>=8.0.0
+
+# Para leitura de arquivos Excel (opcional, se houver .xlsx)
+openpyxl>=3.0.0
